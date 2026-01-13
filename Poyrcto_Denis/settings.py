@@ -1,0 +1,11 @@
+# settings.py
+
+ANCHO = 800
+ALTO = 600
+FPS = 60
+
+BLANCO = (255, 255, 255)
+NEGRO = (0, 0, 0)
+
+VELOCIDAD_JUGADOR = 5
+TAMANO_JUGADOR = 50
